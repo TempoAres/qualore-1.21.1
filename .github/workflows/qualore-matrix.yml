@@ -1,0 +1,56 @@
+name: Build and verify remaining Fabric releases
+on:
+  push:
+    branches: ['release/1.0.0']
+    paths: ['.github/workflows/qualore-matrix.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    strategy:
+      fail-fast: false
+      matrix:
+        minecraft: ['1.16.5', '1.17.1', '1.18.2', '1.19.2', '1.20.1', '1.20.2', '1.20.4', '1.21', '1.21.1', '1.21.4', '1.21.5', '1.21.8', '1.21.10']
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MC: ${{ matrix.minecraft }}
+      SOURCE: 5d9dc86b08c1f2c97f8c2b41133e109e7bf16594
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SOURCE }}
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Compile, check assets and initialize Fabric server
+        run: |
+          export JAVA_8="$JAVA_HOME_21_X64/bin/java" JAVA_16="$JAVA_HOME_21_X64/bin/java"
+          export JAVA_17="$JAVA_HOME_21_X64/bin/java" JAVA_21="$JAVA_HOME_21_X64/bin/java"
+          python3 release/build.py --smoke "$MC" || { tail -100 "build/releases/$MC.log" || true; exit 1; }
+          grep -F '[Qualore] Registered' "build/releases/$MC.log"
+      - name: Publish stable release and verify asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="1.0.0+mc$MC"
+          jar="qualore-1.0.0+mc$MC-fabric.jar"
+          digest=$(sha256sum "build/releases/$jar" | cut -d' ' -f1)
+          echo "$MC $digest"
+          python3 - "$digest" > notes.md <<'PY'
+          import json, os, sys
+          v = os.environ['MC']
+          api = json.load(open('release/targets.json'))[v]['api_version']
+          print(f"Adds {34 if v.startswith('1.16.') else 37} building blocks to Minecraft Java Edition **{v}** with matching recipes, models and survival drops. Open a trapdoor directly above a ladder facing the same way to keep climbing.")
+          if v.startswith('1.16.'):
+              print("\nThe three deepslate and tuff trapdoors are omitted because those materials arrived in Minecraft 1.17.")
+          print(f"\n### Installation\nInstall [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1 or later and [Fabric API {api}](https://modrinth.com/mod/fabric-api/versions?g={v}) for Minecraft {v}. Place `qualore-1.0.0+mc{v}-fabric.jar` in the `mods` folder on both client and server.")
+          print(f"\n### Verification\nThe packaged JAR passed resource checks and Fabric server initialization on Minecraft {v}.\n\nSHA-256 `{sys.argv[1]}`")
+          PY
+          if ! gh release view "$tag" > /dev/null 2>&1; then
+            gh release create "$tag" "build/releases/$jar" --target "$SOURCE" --title "Qualore 1.0.0 for Minecraft $MC (Fabric)" --notes-file notes.md --latest=false
+          fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq '.assets[0].digest')" = "sha256:$digest"
