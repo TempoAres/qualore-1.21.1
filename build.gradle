@@ -1,5 +1,5 @@
 plugins {
-	id 'fabric-loom' version '1.7-SNAPSHOT'
+	id 'fabric-loom' version '1.7.4'
 	id 'maven-publish'
 }
 
@@ -22,6 +22,12 @@ fabricApi {
 	configureDataGeneration()
 }
 
+// Loom 1.7 adds its datagen output to clean. These resources are tracked
+// inputs for normal builds, so cleaning must preserve them.
+tasks.named('clean', Delete) {
+    setDelete(layout.buildDirectory)
+}
+
 dependencies {
 	// To change the versions see the gradle.properties file
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
@@ -32,6 +38,9 @@ dependencies {
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 	
 }
+
+// Texture pools also generate models for their vanilla base blocks.
+sourceSets.main.resources.exclude 'assets/minecraft/**', '.cache/**'
 
 processResources {
 	inputs.property "version", project.version
@@ -77,4 +86,17 @@ publishing {
 		// The repositories here will be used for publishing your artifact, not for
 		// retrieving dependencies.
 	}
+}
+
+// Keep regression tests and their entrypoint out of the shipped mod.
+loom {
+    runs {
+        gametest {
+            server()
+            name "Qualore GameTests"
+            source sourceSets.test
+            vmArg "-Dfabric-api.gametest"
+            runDir "build/gametest"
+        }
+    }
 }

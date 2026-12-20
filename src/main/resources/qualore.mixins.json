@@ -3,7 +3,7 @@
 	"package": "net.tempo.qualore.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+		"GateMiningMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

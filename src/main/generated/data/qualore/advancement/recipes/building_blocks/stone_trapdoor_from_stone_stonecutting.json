@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:stone_trapdoor_from_stone_stonecutting"
+        "recipe": "qualore:stone_trapdoor_from_stone_stonecutting"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "minecraft:stone_trapdoor_from_stone_stonecutting"
+      "qualore:stone_trapdoor_from_stone_stonecutting"
     ]
   }
 }

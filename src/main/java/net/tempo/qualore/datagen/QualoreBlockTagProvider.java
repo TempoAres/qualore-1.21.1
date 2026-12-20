@@ -55,22 +55,26 @@ public class QualoreBlockTagProvider extends FabricTagProvider.BlockTagProvider 
         getOrCreateTagBuilder(BlockTags.STAIRS).add(QualoreBlocks.SMOOTH_STONE_STAIRS);
         getOrCreateTagBuilder(BlockTags.STAIRS).add(QualoreBlocks.CUT_SANDSTONE_STAIRS);
         getOrCreateTagBuilder(BlockTags.STAIRS).add(QualoreBlocks.CUT_RED_SANDSTONE_STAIRS);
+        getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE).add(
+                QualoreBlocks.RED_NETHER_BRICK_FENCE,
+                QualoreBlocks.NETHER_BRICK_FENCE_GATE,
+                QualoreBlocks.RED_NETHER_BRICK_FENCE_GATE);
         getOrCreateTagBuilder(BlockTags.FENCES).add(QualoreBlocks.RED_NETHER_BRICK_FENCE);
         getOrCreateTagBuilder(BlockTags.FENCE_GATES).add(QualoreBlocks.NETHER_BRICK_FENCE_GATE);
         getOrCreateTagBuilder(BlockTags.FENCE_GATES).add(QualoreBlocks.RED_NETHER_BRICK_FENCE_GATE);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.ANDESITE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.BLACKSTONE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.DEEPSLATE_TILE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.DIORITE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.END_STONE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.GRANITE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.POLISHED_DEEPSLATE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.PRISMARINE_BRICK_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.PURPUR_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.QUARTZ_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.RED_SANDSTONE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.SANDSTONE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.STONE_TRAPDOOR);
-        getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS).add(QualoreBlocks.TUFF_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.ANDESITE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.BLACKSTONE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.DEEPSLATE_TILE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.DIORITE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.END_STONE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.GRANITE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.POLISHED_DEEPSLATE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.PRISMARINE_BRICK_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.PURPUR_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.QUARTZ_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.RED_SANDSTONE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.SANDSTONE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.STONE_TRAPDOOR);
+        getOrCreateTagBuilder(BlockTags.TRAPDOORS).add(QualoreBlocks.TUFF_TRAPDOOR);
     }
 }

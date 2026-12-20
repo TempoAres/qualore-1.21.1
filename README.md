@@ -5,17 +5,25 @@ The list of additions can be found below, releases on GitHub and Modrinth.
 
 Compiling
 =========
-Download the code as a .zip, open it as a project in your IDE.
-After setting the JAVA_HOME path and a project SDK open the Terminal and run ".\gradlew build". The .jar file will be in build/libs.
+Use JDK 21. Run `./gradlew build` on Linux or macOS, or `.\gradlew.bat build` on Windows.
+Install the JAR from `build/libs` without the `-sources` suffix alongside Fabric API for Minecraft 1.21.1.
+
+Run `./gradlew runGametest` to test ladder climbing, hand and redstone controls, and mining drops.
+After editing the data providers, run `./gradlew runDatagen` before rebuilding.
+
+Trapdoors and ladders
+=========
+Open a trapdoor directly above the top ladder, with both facing the same direction.
+You can climb through either a top or bottom trapdoor. Closing it stops the climb.
+All 14 materials work by hand and with redstone. Use a pickaxe to collect them.
 
 Crafting
 =========
-Due to the Wall Crafting Recipe, Trapdoors are crafted like Doors:
-- OXX
-- OXX
-- OXX
+Craft two trapdoors with six matching blocks in two adjacent columns, like a door.
+Use the base material named in the list below. For example, End Stone Trapdoors use plain End Stone.
 
-The Materials needed, are the exact same as the names below, meaning "End Stone Trapdoors" are crafted using "end_stone", not "end_stone_bricks".
+To craft three Red Nether Brick Fences, fill two rows. In each row, put one Nether Brick item between two Red Nether Bricks blocks.
+Six Red Nether Bricks in two full rows still make vanilla walls.
 
 Addition List
 =========

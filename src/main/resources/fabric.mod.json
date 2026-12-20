@@ -3,15 +3,15 @@
 	"id": "qualore",
 	"version": "${version}",
 	"name": "Qualore Mod",
-	"description": "Adds missing Stairs/Slabs/Walls because Mojang forgor",
+	"description": "Adds stone stairs, slabs, walls and trapdoors, plus Nether brick fences and gates.",
 	"authors": [
 		"Tempo"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/TempoAres/qualore-1.21.1",
+		"issues": "https://github.com/TempoAres/qualore-1.21.1/issues"
 	},
-	"license": "MIT",
+	"license": "CC0-1.0",
 	"icon": "assets/qualore/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -25,16 +25,11 @@
 			"net.tempo.qualore.QualoreModClient"
 		]
 	},
-	"mixins": [
-		"qualore.mixins.json"
-	],
+	"mixins": ["qualore.mixins.json"],
 	"depends": {
 		"fabricloader": ">=0.16.5",
 		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
 	}
 }

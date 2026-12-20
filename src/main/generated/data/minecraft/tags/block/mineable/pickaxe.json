@@ -18,6 +18,9 @@
     "qualore:red_sandstone_trapdoor",
     "qualore:sandstone_trapdoor",
     "qualore:stone_trapdoor",
-    "qualore:tuff_trapdoor"
+    "qualore:tuff_trapdoor",
+    "qualore:red_nether_brick_fence",
+    "qualore:nether_brick_fence_gate",
+    "qualore:red_nether_brick_fence_gate"
   ]
 }

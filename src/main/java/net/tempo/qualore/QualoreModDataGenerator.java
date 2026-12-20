@@ -8,8 +8,8 @@ public class QualoreModDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
 		FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
-		pack.addProvider(QualoreBlockTagProvider::new);
-		pack.addProvider(QualoreItemTagProvider::new);
+		var blocks = pack.addProvider(QualoreBlockTagProvider::new);
+		pack.addProvider((output, registries) -> new QualoreItemTagProvider(output, registries, blocks));
 		pack.addProvider(QualoreLootTableProvider::new);
 		pack.addProvider(QualoreModelProvider::new);
 		pack.addProvider(QualoreRecipeProvider::new);
