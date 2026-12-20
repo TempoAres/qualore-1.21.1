@@ -1,0 +1,221 @@
+{
+  "1.16.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/54fa3af57d041d2771e66d390197b2c0288e697c/1.16.1.json",
+    "sha1": "54fa3af57d041d2771e66d390197b2c0288e697c",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.18.0%2Bbuild.387-1.16.1/fabric-api-0.18.0%2Bbuild.387-1.16.1.jar",
+    "api_sha512": "5b70a6880274b6be4dc1fb817b25c06d47160d2bc390ea914f9a6578376b30f45bfcacd71953e0bea6af7a326f6f5597d2e714a298f4d36ecea5f62cbe6f51c2",
+    "api_version": "0.18.0+build.387-1.16.1",
+    "yarn": "1.16.1+build.21",
+    "inter_sha256": "1daffb2da1503d79ab3f9ea3cf258ec5045cc41204d2a1151321e26652f3c654",
+    "yarn_sha256": "cf3cc87c146042767d0d46191c9cd6bb47a22404956726fcb851c0acb851fa0b"
+  },
+  "1.16.5": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/fba9f7833e858a1257d810d21a3a9e3c967f9077/1.16.5.json",
+    "sha1": "fba9f7833e858a1257d810d21a3a9e3c967f9077",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.42.0%2B1.16/fabric-api-0.42.0%2B1.16.jar",
+    "api_sha512": "20defa796ea605fbad3285a7216c3bf8ac88bffbd0eee997c77e49dd6fbcf86631ef4ab75ab571d3d402181d1aa5c2bd945985a5119b411ef014b31c4ee1a5fb",
+    "api_version": "0.42.0+1.16",
+    "yarn": "1.16.5+build.10",
+    "inter_sha256": "d2e35bbd6aa35c2fe0880e064ea428cb7e2355010903ebad67e4048348bc25a0",
+    "yarn_sha256": "9a7263629e5870f2788cc947f932b3d8d8606c29145babe1377b4c49796da615"
+  },
+  "1.17.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/e0e7ab5ed6f55bbd874ef95be3c9356d67e64b57/1.17.1.json",
+    "sha1": "e0e7ab5ed6f55bbd874ef95be3c9356d67e64b57",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.46.1%2B1.17/fabric-api-0.46.1%2B1.17.jar",
+    "api_sha512": "3348593a87d0f9dd7b10e2583c2d02c8120a0eb78c4c220fe6833d3cb36bc1820fa719d546e8cf9e6acd2035918a95589484a4eccc52d58e8d319a8979b8473b",
+    "api_version": "0.46.1+1.17",
+    "yarn": "1.17.1+build.65",
+    "inter_sha256": "17e0f7e943bdbf8aeb70f42a2fc27ee677cfbf2c9bb3f31dd6c999bcaa619c09",
+    "yarn_sha256": "68393111958e5cc6d829aee89058d11256bb94cfda4a90713b3201affb863df9"
+  },
+  "1.18.2": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/1a561f13f2d007d968f01636e726bbb5aabbf01f/1.18.2.json",
+    "sha1": "1a561f13f2d007d968f01636e726bbb5aabbf01f",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/qk28POfr/fabric-api-0.77.0%2B1.18.2.jar",
+    "api_sha512": "adb62b0d73e83cf9302a59a55ffe7ca2cf6f4ebb34312ec09e0f56b99ebc173e02dd4f0b8ec059d7262a14857dc1911645b090e460f20fd8e2d48aa5f2fdbefa",
+    "api_version": "0.77.0+1.18.2",
+    "yarn": "1.18.2+build.4",
+    "inter_sha256": "fc9863bf2f3e93478b24f1c71c2ce316ebd9f768f408ab3a25cd575bf31340df",
+    "yarn_sha256": "707f6efcfa69446817a532fe5f90011bdcd991f3827978d04184e39c23a3774b"
+  },
+  "1.19.2": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb/1.19.2.json",
+    "sha1": "9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6g95K303/fabric-api-0.77.0%2B1.19.2.jar",
+    "api_sha512": "1b8f180fe24a971b1a28758f1fa2cb4afa7f52d8bac6c9e68e6dcf0c4fc6cf2024becb1dabfa17e5a24b7c47aecd945af3531d1b3c72319d986011f1d0067338",
+    "api_version": "0.77.0+1.19.2",
+    "yarn": "1.19.2+build.28",
+    "inter_sha256": "0f5dc71d6d24ec0f573953d005a66b0b2e02a85cc0302231e95c5e1a681f2767",
+    "yarn_sha256": "116df44bc49704d9e0ac8f4e99eb0f7ae5550c6041ff7f2915461e776283301f"
+  },
+  "1.19.4": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/b9e082c2eab298e272a48877fd5c51deea627ecb/1.19.4.json",
+    "sha1": "b9e082c2eab298e272a48877fd5c51deea627ecb",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nyAmoHlr/fabric-api-0.87.2%2B1.19.4.jar",
+    "api_sha512": "d839c678699130db605ac580484b5193c302dfa1ed91014c138cb1354874cef0d16580c7c11bedece3cf8a027ddbb4755d4924f6045970a6af608ff0fed898eb",
+    "api_version": "0.87.2+1.19.4",
+    "yarn": "1.19.4+build.2",
+    "inter_sha256": "b50ac85a813e42b49deb127214643494dc9b434e637df737149a0a82c392e364",
+    "yarn_sha256": "65dda26c62152271757cf6e7613d0748b872d061433a6d287f5a873784ae8033"
+  },
+  "1.20.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/7d22ec1fc932b4fcd0606ad7d076e47c31bb98c9/1.20.1.json",
+    "sha1": "7d22ec1fc932b4fcd0606ad7d076e47c31bb98c9",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+    "api_sha512": "fbb0b2f252a5495a65a14f0a12ae850584b0504b0690aaf10442a22c518e1563456605b892889f334ac3b5c78d215c70ddb50483a463f59682689ad8997bf3ff",
+    "api_version": "0.92.13+1.20.1",
+    "yarn": "1.20.1+build.10",
+    "inter_sha256": "26b60a7dac40e19609cdf095f7124a79ea426d8a84344bc8883c7210f0294799",
+    "yarn_sha256": "5444b470f35b892862908bb27314c0b5b325369fd60896d8d809e635d5371bea"
+  },
+  "1.20.2": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/0aa8977deae260774de557c046f15bae6ecf6e58/1.20.2.json",
+    "sha1": "0aa8977deae260774de557c046f15bae6ecf6e58",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/8GVp7wDk/fabric-api-0.91.6%2B1.20.2.jar",
+    "api_sha512": "bfa5c6f949cb782ce84de24ad3ef324690fa4f84dea57e4d2f311e1b30b9ed1dac2c17aee25f7a26d0312d808f2ed6a8ab81c79d38dda9774c87c324305cec67",
+    "api_version": "0.91.6+1.20.2",
+    "yarn": "1.20.2+build.4",
+    "inter_sha256": "83f90dc66a56fb431c23ae219038be0617136b4389526528358dba5f33543e41",
+    "yarn_sha256": "4ff8e1555602a808d0a902667be78aeca7aed59699009be2797c10accc73c78b"
+  },
+  "1.20.4": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/3a2363d905815b524c8853f60d7b38cb264309c6/1.20.4.json",
+    "sha1": "3a2363d905815b524c8853f60d7b38cb264309c6",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/BPX6fK06/fabric-api-0.97.3%2B1.20.4.jar",
+    "api_sha512": "ea1e47672a1e0fef7fa3fd7f7b396b5a8fb2c46e6ce33dbc4cc2b8d320bc7b775a0de42a478302419c8063c47fbc18bb2ad7551772f54af8059132ac2cb4f108",
+    "api_version": "0.97.3+1.20.4",
+    "yarn": "1.20.4+build.3",
+    "inter_sha256": "c2df2c16cfdbf291a748aa937c80e79dc74cf7a3ef6266891d370a0e1f03cc4f",
+    "yarn_sha256": "7d976ac58cda922a03a1cefe4a5af082758d0c434cc2d6fe2d9a5c20d2da3f1d"
+  },
+  "1.20.6": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/2518df1b7e3054b24a09ccf8d22b2cdab74a42a5/1.20.6.json",
+    "sha1": "2518df1b7e3054b24a09ccf8d22b2cdab74a42a5",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ocg4hG3t/fabric-api-0.100.8%2B1.20.6.jar",
+    "api_sha512": "414f19f903a093c39006e1919a81bea43c3b6728b88e358dc2611ab44b8087e25abc504c66926f245342fa2a245c07462ed62897f15d6c84006b7acf6214ca46",
+    "api_version": "0.100.8+1.20.6",
+    "yarn": "1.20.6+build.3",
+    "inter_sha256": "74cbb071d42fcc3e4cf6b3488806ccc8955a06b799926f1fe92a696cd98eccf3",
+    "yarn_sha256": "7870f37ab7e85905cc330b67b1178bad977d36f8c85d156af9cc6811d8dd7700"
+  },
+  "1.21": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/86927e7a30d7b83e1260d826090e7284a3fe509b/1.21.json",
+    "sha1": "86927e7a30d7b83e1260d826090e7284a3fe509b",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/oGwyXeEI/fabric-api-0.102.0%2B1.21.jar",
+    "api_sha512": "11732c4e36c3909360a24aa42a44da89048706cf10aaafa0404d7153cbc7395ff68a130f7b497828d6932740e004416b692650c3fbcc1f32babd7cb6eb9791d8",
+    "api_version": "0.102.0+1.21",
+    "yarn": "1.21+build.9",
+    "inter_sha256": "5567849f76f552ec3dac68bbb1da92d345e588bc28416cc176bfb9dda1bfd1ec",
+    "yarn_sha256": "fcbf14c2d0ebd05f54db90333d14cc1cefbbd2f75fecbe7b32a082eb2fb505cb"
+  },
+  "1.21.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/467f556e32880aa59b8eb2d209e83d96202cf94a/1.21.1.json",
+    "sha1": "467f556e32880aa59b8eb2d209e83d96202cf94a",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+    "api_sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82",
+    "api_version": "0.116.19+1.21.1",
+    "yarn": "1.21.1+build.3",
+    "inter_sha256": "e8bd6a4c39e235ee2dc73063558610775c72a2572fa0c6b32915b149074012a6",
+    "yarn_sha256": "4ec570889585cb958b7d3c9dd94ce4064b16ab797dffec152bc8486c59a4010b"
+  },
+  "1.21.4": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/a564ad80fc1a102f6a85be5e02489b972abc51f7/1.21.4.json",
+    "sha1": "a564ad80fc1a102f6a85be5e02489b972abc51f7",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar",
+    "api_sha512": "16b679f6a42549ca3b6bc147de710b2c8ba2d5e4661ed88df22782c05a4a5f6c1163d7b13867687ed91acde0fdfe5a5037d05662431c946865b58396284e7ee7",
+    "api_version": "0.119.4+1.21.4",
+    "yarn": "1.21.4+build.8",
+    "inter_sha256": "2ca8d753e5338f78a44379567b391978ec694c08f681880f81ce76999da8ef51",
+    "yarn_sha256": "a7a042f45ebc0384d5b72c926a435695610380c1a4dab0992fa8dd0aa386f960"
+  },
+  "1.21.5": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/cbed808d267492ef7afb8a2576640c9f4ea317db/1.21.5.json",
+    "sha1": "cbed808d267492ef7afb8a2576640c9f4ea317db",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/kKEGlsne/fabric-api-0.128.2%2B1.21.5.jar",
+    "api_sha512": "0e42b72d1a63a45c1b64cdabafd15f4d236bbda5521964d687afa1f833d4022f96c7ffab5dd4471aba0190be588f092d156bf14a50b794895fb3286ec899bcf7",
+    "api_version": "0.128.2+1.21.5",
+    "yarn": "1.21.5+build.1",
+    "inter_sha256": "20827c1b85fe6ccee6ee25ac0b3c42d28813697d60eb51faa850190ff4450764",
+    "yarn_sha256": "cdb54815cbd148aac9c7538fa47cbf0d0acb9f9efe8c42fc90df36c10ce3d3ad"
+  },
+  "1.21.8": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/80d62686a577c7f19fe0dc2abce2cbcea524d774/1.21.8.json",
+    "sha1": "80d62686a577c7f19fe0dc2abce2cbcea524d774",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/g58ofrov/fabric-api-0.136.1%2B1.21.8.jar",
+    "api_sha512": "eb1a6b5fc9912c68409493f10f43c3b61adda1d789ede9c83b16d0a95a2eb96bd630472866e163960479eb1b4d1196d09ade5aadc9da62624e800640c706c4a9",
+    "api_version": "0.136.1+1.21.8",
+    "yarn": "1.21.8+build.1",
+    "inter_sha256": "28c5e58cc82093327498edc7c62561b22421c8e80f51f3f90edb156b9b60262d",
+    "yarn_sha256": "af0be370862072ba1b2f30aed5473e52ae2e0f232d89090741319553895a6043"
+  },
+  "1.21.10": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/880d8898ca486746e727c46b49f596efe63eb62f/1.21.10.json",
+    "sha1": "880d8898ca486746e727c46b49f596efe63eb62f",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tV4Gc0Zo/fabric-api-0.138.4%2B1.21.10.jar",
+    "api_sha512": "5e64c53391dfd1c059777d671c52be17a4e27a29d9bd7340ea9e3f55ce7a770b38db0a15e0966e981ee8c1b9372fb89543a278521624689268acebb85bd5c6e9",
+    "api_version": "0.138.4+1.21.10",
+    "yarn": "1.21.10+build.3",
+    "inter_sha256": "3e62afb37aded204166ffdc23ec2eea86f5e9119f11c89d670fa7dd44e00369e",
+    "yarn_sha256": "fcd23951b6d1f4a82a4887a6adc6bce40ec5a9e2fc21c528727fadb54a7394c7"
+  },
+  "1.21.11": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/4d5135cf09ae5cffc9af649d7a5ab24934ebca7b/1.21.11.json",
+    "sha1": "4d5135cf09ae5cffc9af649d7a5ab24934ebca7b",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+    "api_sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487",
+    "api_version": "0.141.7+1.21.11",
+    "yarn": "1.21.11+build.6",
+    "inter_sha256": "f45b9530d0becae596fd48743e3ee1733cc2cdc69128cdb7d8d3571de163ab87",
+    "yarn_sha256": "e8112359716235dc4fd7f0bd4a6162fd728e0d1067d9fa02f289edaaccd37718"
+  },
+  "26.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/4607379d733dc2fdf463c113091332f5549dde54/26.1.json",
+    "sha1": "4607379d733dc2fdf463c113091332f5549dde54",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/eWibLX0f/fabric-api-0.155.5%2B26.1.2.jar",
+    "api_sha512": "297dca1f8aa84856cf828704da4507c538d2d81242b28ccac75729de72a4fcbd0bde724e8909d4fb95b47311a17fa391d1e81112594af25bfa1093801c78a6ff",
+    "api_version": "0.155.5+26.1.2"
+  },
+  "26.1.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/05196c486796d6c7a7723330b5016529e71e5d0b/26.1.1.json",
+    "sha1": "05196c486796d6c7a7723330b5016529e71e5d0b",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/eWibLX0f/fabric-api-0.155.5%2B26.1.2.jar",
+    "api_sha512": "297dca1f8aa84856cf828704da4507c538d2d81242b28ccac75729de72a4fcbd0bde724e8909d4fb95b47311a17fa391d1e81112594af25bfa1093801c78a6ff",
+    "api_version": "0.155.5+26.1.2"
+  },
+  "26.1.2": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/b3013c0ca7ee49df3f76426290d178dab9bfd01e/26.1.2.json",
+    "sha1": "b3013c0ca7ee49df3f76426290d178dab9bfd01e",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/eWibLX0f/fabric-api-0.155.5%2B26.1.2.jar",
+    "api_sha512": "297dca1f8aa84856cf828704da4507c538d2d81242b28ccac75729de72a4fcbd0bde724e8909d4fb95b47311a17fa391d1e81112594af25bfa1093801c78a6ff",
+    "api_version": "0.155.5+26.1.2"
+  },
+  "26.2": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/fee09fdb5a5345b3299abdf8c3bf3510ecbb145a/26.2.json",
+    "sha1": "fee09fdb5a5345b3299abdf8c3bf3510ecbb145a",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar",
+    "api_sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271",
+    "api_version": "0.161.2+26.2"
+  },
+  "26.3": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/8a56e718e635b6285e362744be29149f3402cc6c/26.3.json",
+    "sha1": "8a56e718e635b6285e362744be29149f3402cc6c",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
+    "api_sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854",
+    "api_version": "0.170.0+26.3"
+  },
+  "26.4": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/939140a66838424aa7b3e2e2457bdfba2577f29c/26.4.json",
+    "sha1": "939140a66838424aa7b3e2e2457bdfba2577f29c",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ePTbzLyF/fabric-api-0.170.0%2B26.4.1.jar",
+    "api_sha512": "578441b06a128316751ee0747384d63dafac2d9af04d512ddce71fca07d23c704e457203760b9e35401e448f59962ad1899cd5edc580e1c207190e3f27c5baa9",
+    "api_version": "0.170.0+26.4.1"
+  },
+  "26.4.1": {
+    "metadata": "https://piston-meta.mojang.com/v1/packages/2e78ccd27d8b41f8450ba452a9d47689ee544578/26.4.1.json",
+    "sha1": "2e78ccd27d8b41f8450ba452a9d47689ee544578",
+    "api": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ePTbzLyF/fabric-api-0.170.0%2B26.4.1.jar",
+    "api_sha512": "578441b06a128316751ee0747384d63dafac2d9af04d512ddce71fca07d23c704e457203760b9e35401e448f59962ad1899cd5edc580e1c207190e3f27c5baa9",
+    "api_version": "0.170.0+26.4.1"
+  }
+}

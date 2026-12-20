@@ -1,0 +1,25 @@
+package net.tempo.qualore.mixin;
+
+import net.tempo.qualore.Qualore;
+
+import net.minecraft.@ITEM_PATH@.ItemStack;
+import net.minecraft.@BLOCK_PATH@.BlockState;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+
+// Vanilla includes every fence gate in the axe tag. Preserve gate connections
+// without giving axes a speed bonus or drops on Qualore's two brick gates.
+@Mixin(ItemStack.class)
+abstract class GateMining {
+    @Inject(method = "@SPEED@", at = @At("HEAD"), cancellable = true, remap = false)
+    private void qualore$speed(BlockState state, CallbackInfoReturnable<Float> callback) {
+        if (state.getBlock() instanceof Qualore.Gate && @AXE@) callback.setReturnValue(1.0F);
+    }
+
+    @Inject(method = "@SUITABLE@", at = @At("HEAD"), cancellable = true, remap = false)
+    private void qualore$drops(BlockState state, CallbackInfoReturnable<Boolean> callback) {
+        if (state.getBlock() instanceof Qualore.Gate && @AXE@) callback.setReturnValue(false);
+    }
+}

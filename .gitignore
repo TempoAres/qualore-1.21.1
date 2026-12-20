@@ -42,3 +42,5 @@ replay_*.log
 # Local isolation backups and datagen bookkeeping
 ~BROMIUM/
 src/main/generated/.cache/
+
+release/__pycache__/

@@ -1,0 +1,84 @@
+package net.tempo.qualore;
+
+import java.util.ArrayList;
+import java.util.List;
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.BlockSetTypeBuilder;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.WoodType;
+@SOUND_IMPORT@
+
+public final class Qualore implements ModInitializer {
+    private static final List<Block> blocks = new ArrayList<>();
+    private static final WoodType BRICK = new WoodTypeBuilder()
+            .@SOUND_METHOD@(@SOUNDS@.NETHER_BRICKS)
+            .fenceGateOpenSound(SoundEvents.COPPER_DOOR_OPEN)
+            .fenceGateCloseSound(SoundEvents.COPPER_DOOR_CLOSE)
+            .build(id("nether_brick"), BlockSetType.STONE);
+
+    private static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath("qualore", path);
+    }
+
+    public static final class Gate extends FenceGateBlock {
+        Gate(BlockBehaviour.Properties settings) { super(BRICK, settings); }
+    }
+
+    private static final class Hatch extends TrapDoorBlock {
+        Hatch(BlockSetType type, BlockBehaviour.Properties settings) { super(type, settings.noOcclusion()); }
+    }
+
+    private static final class Stair extends StairBlock {
+        Stair(Block base, BlockBehaviour.Properties settings) { super(base.defaultBlockState(), settings); }
+    }
+
+    private static void add(String path, Block base) {
+        Identifier name = id(path);
+        BlockBehaviour.Properties settings = BlockBehaviour.Properties.ofFullCopy(base)
+                .setId(ResourceKey.create(Registries.BLOCK, name));
+        Block block;
+        if (path.endsWith("_trapdoor")) {
+            BlockSetType type = BlockSetTypeBuilder.copyOf(BlockSetType.COPPER)
+                    .openableByHand(true).@SOUND_METHOD@(@TRAP_SOUND@).build(@TYPE_ID@);
+            block = new Hatch(type, settings);
+        } else if (path.endsWith("_stairs")) block = new Stair(base, settings);
+        else if (path.endsWith("_wall")) block = new WallBlock(settings);
+        else if (path.endsWith("_slab")) block = new SlabBlock(settings);
+        else if (path.endsWith("_fence")) block = new FenceBlock(settings);
+        else if (path.endsWith("_gate")) block = new Gate(settings);
+        else throw new IllegalArgumentException(path);
+        Registry.register(BuiltInRegistries.BLOCK, name, block);
+        Item.Properties item = new Item.Properties().setId(ResourceKey.create(Registries.ITEM, name))
+                .useBlockDescriptionPrefix();
+        Registry.register(BuiltInRegistries.ITEM, name, new BlockItem(block, item));
+        blocks.add(block);
+    }
+
+    @Override public void onInitialize() {
+@BLOCKS@
+        Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id("qualore"), FabricCreativeModeTab.builder()
+                .title(Component.translatable("itemgroup.qualore.Qualore"))
+                .icon(() -> blocks.get(@ICON@).asItem().getDefaultInstance())
+                .build());
+        CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB, id("qualore")))
+                .register(output -> blocks.forEach(output::accept));
+        CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB,
+                Identifier.fromNamespaceAndPath("minecraft", "building_blocks")))
+                .register(output -> blocks.forEach(output::accept));
+        System.out.println("[Qualore] Registered " + blocks.size() + " blocks and items");
+    }
+}

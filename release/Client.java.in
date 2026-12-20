@@ -1,0 +1,16 @@
+package net.tempo.qualore;
+
+import net.fabricmc.api.ClientModInitializer;
+import net.minecraft.block.Block;
+import net.minecraft.block.TrapdoorBlock;
+import net.minecraft.client.render.*;
+import net.fabricmc.fabric.api.@LAYER_API@.BlockRenderLayerMap;
+
+public final class Client implements ClientModInitializer {
+    @Override public void onInitializeClient() {
+        for (Block block : Qualore.blocks) {
+            if (block instanceof TrapdoorBlock) @LAYER@;
+        }
+@LEGACY_GROUP@
+    }
+}

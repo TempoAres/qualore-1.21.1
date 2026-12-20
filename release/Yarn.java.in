@@ -1,0 +1,51 @@
+package net.tempo.qualore;
+
+import java.util.ArrayList;
+import java.util.List;
+import net.fabricmc.api.ModInitializer;
+import net.minecraft.block.*;
+import net.minecraft.item.*;
+import net.minecraft.util.Identifier;
+@IMPORTS@
+
+public final class Qualore implements ModInitializer {
+    static final List<Block> blocks = new ArrayList<>();
+    static Identifier id(String path) { return @ID@; }
+
+    public static final class Gate extends FenceGateBlock {
+        Gate(AbstractBlock.Settings settings) { super(@GATE@); }
+    }
+
+    private static final class Hatch extends TrapdoorBlock {
+        Hatch(String path, AbstractBlock.Settings settings, Block base) {
+            super(@HATCH@);
+        }
+    }
+
+    private static final class Stair extends StairsBlock {
+        Stair(Block base, AbstractBlock.Settings settings) { super(base.getDefaultState(), settings); }
+    }
+
+    private static void add(String path, Block base) {
+        Identifier name = id(path);
+        AbstractBlock.Settings settings = AbstractBlock.Settings.copy(base)@BLOCK_KEY@;
+        Block block;
+        if (path.endsWith("_trapdoor")) block = new Hatch(path, settings.nonOpaque(), base);
+        else if (path.endsWith("_stairs")) block = new Stair(base, settings);
+        else if (path.endsWith("_wall")) block = new WallBlock(settings);
+        else if (path.endsWith("_slab")) block = new SlabBlock(settings);
+        else if (path.endsWith("_fence")) block = new FenceBlock(settings);
+        else if (path.endsWith("_gate")) block = new Gate(settings);
+        else throw new IllegalArgumentException(path);
+        Registry.register(@REG@.BLOCK, name, block);
+        Item.Settings item = new Item.Settings()@ITEM_KEY@;
+        Registry.register(@REG@.ITEM, name, new BlockItem(block, item));
+        blocks.add(block);
+    }
+
+    @Override public void onInitialize() {
+@BLOCKS@
+@GROUP@
+        System.out.println("[Qualore] Registered " + blocks.size() + " blocks and items");
+    }
+}
