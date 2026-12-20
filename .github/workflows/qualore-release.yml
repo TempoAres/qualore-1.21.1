@@ -1,0 +1,35 @@
+name: Publish Qualore 1.0.0
+on:
+  push:
+    branches: ['release/1.0.0']
+    paths: ['dist/**']
+permissions:
+  contents: write
+concurrency: qualore-1-0-0
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish tested artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for jar in dist/*.jar; do
+            name=$(basename "$jar")
+            [[ "$name" =~ ^qualore-1\.0\.0\+mc([0-9.]+)-fabric\.jar$ ]]
+            version=${BASH_REMATCH[1]}
+            tag="1.0.0+mc$version"
+            sha256sum --check "$jar.sha256"
+            if gh release view "$tag" > /dev/null 2>&1; then
+              continue
+            fi
+            latest=false
+            if [[ "$version" = "26.4.1" ]]; then latest=true; fi
+            gh release create "$tag" "$jar" --target 5d9dc86b08c1f2c97f8c2b41133e109e7bf16594 \
+              --title "Qualore 1.0.0 for Minecraft $version (Fabric)" \
+              --notes-file "$jar.md" --latest="$latest"
+          done
